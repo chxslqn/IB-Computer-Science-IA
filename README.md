@@ -7,3 +7,5 @@ Features in Code:
   - Java Swing-based GUI
   - File handling
   - Search algorithms
+
+IA_Drafting: Contains all the code used. No test cases.
